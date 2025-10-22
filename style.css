@@ -1,0 +1,149 @@
+body {
+  background: radial-gradient(circle at center, #000010, #000);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.titulo {
+  margin-top: 20px;
+  letter-spacing: 2px;
+}
+
+.sistema-solar {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  margin: 50px auto;
+}
+
+.sol {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, yellow, orange, red);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 50px 20px rgba(255, 204, 0, 0.6);
+}
+
+/* Todas as órbitas */
+.orbita {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: girar linear infinite;
+}
+
+/* Cada planeta com tamanho e velocidade diferentes */
+.mercurio {
+  width: 120px;
+  height: 120px;
+  animation-duration: 5s;
+}
+.mercurio .planeta {
+  width: 10px;
+  height: 10px;
+  background: gray;
+}
+
+.venus {
+  width: 180px;
+  height: 180px;
+  animation-duration: 8s;
+}
+.venus .planeta {
+  width: 14px;
+  height: 14px;
+  background: gold;
+}
+
+.terra {
+  width: 250px;
+  height: 250px;
+  animation-duration: 10s;
+}
+.terra .planeta {
+  width: 16px;
+  height: 16px;
+  background: #1e90ff;
+}
+
+.marte {
+  width: 320px;
+  height: 320px;
+  animation-duration: 12s;
+}
+.marte .planeta {
+  width: 14px;
+  height: 14px;
+  background: red;
+}
+
+.jupiter {
+  width: 400px;
+  height: 400px;
+  animation-duration: 18s;
+}
+.jupiter .planeta {
+  width: 30px;
+  height: 30px;
+  background: orange;
+}
+
+.saturno {
+  width: 480px;
+  height: 480px;
+  animation-duration: 20s;
+}
+.saturno .planeta {
+  width: 28px;
+  height: 28px;
+  background: peru;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+.urano {
+  width: 540px;
+  height: 540px;
+  animation-duration: 25s;
+}
+.urano .planeta {
+  width: 22px;
+  height: 22px;
+  background: lightblue;
+}
+
+.netuno {
+  width: 600px;
+  height: 600px;
+  animation-duration: 30s;
+}
+.netuno .planeta {
+  width: 20px;
+  height: 20px;
+  background: royalblue;
+}
+
+.planeta {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* Animação da rotação */
+@keyframes girar {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
